@@ -1,0 +1,1 @@
+GRANT REFERENCES ON 数据库名.* TO user-name;
